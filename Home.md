@@ -39,14 +39,7 @@ Table of contents:
 ### Sample Call:
 
   ```javascript
-    $.ajax({
-      url: "/associates",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
+    // figure it out lol
   ```
 
 
@@ -86,13 +79,5 @@ Table of contents:
 ### Sample Call:
 
   ```javascript
-    $.ajax({
-      url: "/associates",
-      dataType: "json",
-      data: JSON.stringify({ a_id: 0, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 0, t_id: 1}),
-      type : "POST",
-      success : function(r) {
-        console.log(r);
-      }
-    });
+    // figure it out lol
   ```
