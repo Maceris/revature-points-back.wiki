@@ -4,6 +4,7 @@
 
 Table of contents:
 * [Get all associates](#get-all-associates)
+* [Create new associate](#create-new-associate)
 
 ## Get all associates
 
@@ -42,6 +43,54 @@ Table of contents:
       url: "/associates",
       dataType: "json",
       type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+## Create new associate
+
+  Creates a new associate.
+
+### URL
+
+  /associates
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ id : 0, firstname: [string],  lastname: [string], username: [string], password: [string], balance: [integer] }`
+   
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ id : 12, firstname: "Michael",  lastname: "Bay", username: "explosionboy", password: "password123", balance: 0 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+### Sample Call:
+
+  ```javascript
+    $.ajax({
+      url: "/associates",
+      dataType: "json",
+      data: JSON.stringify({ "id": 0, "firstname": "Michael",  "lastname": "Bay", "username": "explosionboy", "password": "password123", "balance": 0 }),
+      type : "POST",
       success : function(r) {
         console.log(r);
       }
