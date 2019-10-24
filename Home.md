@@ -1,3 +1,3 @@
 # API Documentation
 
-* [Example Documentation](Example)
+[Example Documentation](Example)
