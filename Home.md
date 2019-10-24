@@ -29,7 +29,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `[{ id : 12, firstname: "Michael",  lastname: "Bay", username: "explosionboy", password: "password123", balance: 12003 }, { id : 13, firstname: "Steve",  lastname: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73 }]`
+    **Content:** `[{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }, { a_id : 13, f_name: "Steve",  l_name: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, t_id: 1 }]`
  
 ### Error Response:
 
@@ -70,13 +70,13 @@ Table of contents:
 
   **Required:**
  
-   `{ id : 0, firstname: [string],  lastname: [string], username: [string], password: [string], balance: [integer] }`
+   `{ a_id : 0, f_name: [string],  l_name: [string], username: [string], password: [string], balance: [integer], t_id: 2 }`
    
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, firstname: "Michael",  lastname: "Bay", username: "explosionboy", password: "password123", balance: 0 }`
+    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 0, t_id: 0 }`
  
 ### Error Response:
 
@@ -89,7 +89,7 @@ Table of contents:
     $.ajax({
       url: "/associates",
       dataType: "json",
-      data: JSON.stringify({ "id": 0, "firstname": "Michael",  "lastname": "Bay", "username": "explosionboy", "password": "password123", "balance": 0 }),
+      data: JSON.stringify({ a_id: 0, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 0, t_id: 1}),
       type : "POST",
       success : function(r) {
         console.log(r);
