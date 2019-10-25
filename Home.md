@@ -6,10 +6,13 @@ Table of contents:
 * [Login](#login)
 * [Get associate by ID](#get-associate-by-id)
 * [Update associate by ID](#update-associate-by-id)
+* [Delete associate by ID](#delete-associate-by-id)
+* [Get all trainers](#get-all-trainers)
+* [Create new trainer](#create-new-trainer)
 
 ## Get all associates
 
-  Returns json data for all associates.
+  Returns JSON data for all associates.
 
 ### URL
 
@@ -182,3 +185,110 @@ Table of contents:
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Delete associate by ID
+
+  Delete a single associate.
+
+### URL
+
+  /associates/:id
+
+### Method:
+
+  `DELETE`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ a_id : 12, f_name: "Sean",  l_name: "Pen", username: "freshlydeletedboy", password: "password123", balance: 1200, t_id: 1 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "User doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Get all trainers
+
+  Returns JSON data for all trainers.
+
+### URL
+
+  /trainers
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `[{ t_id : 1, f_name: "Adam",  l_name: "AlsoAdam", username: "adam", password: "password2" }, { t_id : 2, f_name: "Bruce",  l_name: "Lee", username: "steve33", password: "D6?erR@f^N$ReaYS" }]`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Create new trainer
+
+  Creates a new trainer.
+
+### URL
+
+  /trainers
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ t_id : 0, f_name: [string],  l_name: [string], username: [string], password: [string] }`
+   
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
