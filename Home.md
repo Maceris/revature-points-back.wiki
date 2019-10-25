@@ -9,6 +9,9 @@ Table of contents:
 * [Delete associate by ID](#delete-associate-by-id)
 * [Get all trainers](#get-all-trainers)
 * [Create new trainer](#create-new-trainer)
+* [Get trainer by ID](#get-trainer-by-id)
+* [Update trainer by ID](#update-trainer-by-id)
+* [Get associates for trainer](#get-associates-for-trainer)
 
 ## Get all associates
 
@@ -139,7 +142,7 @@ Table of contents:
 ### Error Response:
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+    **Content:** `{ error : "Associate doesn't exist" }`
 
   OR
 
@@ -179,7 +182,7 @@ Table of contents:
 ### Error Response:
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+    **Content:** `{ error : "Associate doesn't exist" }`
 
   OR
 
@@ -218,7 +221,7 @@ Table of contents:
 ### Error Response:
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+    **Content:** `{ error : "Associate doesn't exist" }`
 
   OR
 
@@ -288,6 +291,123 @@ Table of contents:
     **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
  
 ### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Get trainer by ID
+
+  Returns JSON data about a single trainer.
+
+### URL
+
+  /trainers/:id
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Trainer doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Update trainer by ID
+
+  Update a single trainer.
+
+### URL
+
+  /trainers/:id
+
+### Method:
+
+  `PUT`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  **Required:**
+ 
+   `{ t_id : [integer], f_name: [string],  l_name: [string], username: [string], password: [string] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Trainer doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Get associates for trainer
+
+  Returns JSON data about all the associates in a trainers batch.
+
+### URL
+
+  /trainers/:id/associates
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `[{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 7 }, { a_id : 13, f_name: "Steve",  l_name: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, t_id: 7 }]`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Trainer doesn't exist" }`
+
+  OR
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
