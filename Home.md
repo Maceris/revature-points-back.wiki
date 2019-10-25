@@ -1,9 +1,9 @@
 # API Documentation
 
 Table of contents:
+* [Login](#login)
 * [Get all associates](#get-all-associates)
 * [Create new associate](#create-new-associate)
-* [Login](#login)
 * [Get associate by ID](#get-associate-by-id)
 * [Update associate by ID](#update-associate-by-id)
 * [Delete associate by ID](#delete-associate-by-id)
@@ -21,6 +21,40 @@ Table of contents:
 * [Get reward by ID](#get-reward-by-id)
 * [Update reward by ID](#update-reward-by-id)
 * [Delete reward by ID](#delete-reward-by-id)
+
+
+## Login
+
+  Attempt to log in with a username and password.
+
+### URL
+
+  /login
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ username: [string], password: [string] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
 
 ## Get all associates
 
@@ -81,39 +115,6 @@ Table of contents:
 
   * **Code:** 200 <br />
     **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 0, t_id: 0 }`
- 
-### Error Response:
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-
-## Login
-
-  Attempt to log in with a username and password.
-
-### URL
-
-  /login
-
-### Method:
-
-  `POST`
-  
-### URL Params
-
-   None
-
-### Data Params
-
-  **Required:**
- 
-   `{ username: [string], password: [string] }`
-
-### Success Response:
-
-  * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
  
 ### Error Response:
 
