@@ -561,3 +561,186 @@ Table of contents:
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Get all rewards
+
+  Returns JSON data for all rewards.
+
+### URL
+
+  /rewards
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `[{ r_id: 1, name: "Backpack", price: 10000, stock: 7 }, { r_id: 2, name: "Fidget Spinner", price: 1000, stock: 30 }]`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Create new reward
+
+  Creates a new reward.
+
+### URL
+
+  /rewards
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ r_id: 0, name: [string], price: [integer], stock: [integer] }`
+   
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ r_id: 1, name: "Backpack", price: 10000, stock: 7 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Get reward by ID
+
+  Returns JSON data about a single reward.
+
+### URL
+
+  /rewards/:id
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ r_id: 1, name: "Backpack", price: 10000, stock: 7 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Reward doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Update reward by ID
+
+  Update a single reward.
+
+### URL
+
+  /rewards/:id
+
+### Method:
+
+  `PUT`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  **Required:**
+ 
+   `{ r_id: [integer], name: [string], price: [integer], stock: [integer] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ r_id: 1, name: "Backpack", price: 10000, stock: 7 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Reward doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Delete reward by ID
+
+  Delete a single reward.
+
+### URL
+
+  /rewards/:id
+
+### Method:
+
+  `DELETE`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ r_id: 1, name: "Backpack", price: 10000, stock: 7 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Reward doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
