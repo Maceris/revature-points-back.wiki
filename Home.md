@@ -1,6 +1,7 @@
 # API Documentation
 
 Table of contents:
+* [Route summary](#route-summary)
 * [Login](#login)
 * [Get all associates](#get-all-associates)
 * [Create new associate](#create-new-associate)
@@ -21,6 +22,21 @@ Table of contents:
 * [Get reward by ID](#get-reward-by-id)
 * [Update reward by ID](#update-reward-by-id)
 * [Delete reward by ID](#delete-reward-by-id)
+
+## Route summary
+
+| Route                      | Methods                |
+|----------------------------|------------------------|
+| `/login`                   | `POST`                 |
+| `/associates`              | `GET`, `POST`          |
+| `/associates/:id`          | `GET`, `PUT`, `DELETE` |
+| `/trainers`                | `GET`, `POST`          |
+| `/trainers/:id`            | `GET`, `PUT`           |
+| `/trainers/:id/associates` | `GET`                  |
+| `/purchases`               | `GET`, `POST`          |
+| `/purchases/:id`           | `GET`, `PUT`           |
+| `/rewards`                 | `GET`, `POST`          |
+| `/rewards/:id`             | `GET`, `PUT`, `DELETE` |
 
 
 ## Login
