@@ -12,6 +12,10 @@ Table of contents:
 * [Get trainer by ID](#get-trainer-by-id)
 * [Update trainer by ID](#update-trainer-by-id)
 * [Get associates for trainer](#get-associates-for-trainer)
+* [Get all purchases](#get-all-purchases)
+* [Create new purchase](#create-new-purchase)
+* [Get purchase by ID](#get-purchase-by-id)
+* [Update purchase by ID](#update-purchase-by-id)
 
 ## Get all associates
 
@@ -412,3 +416,148 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
+
+
+## Get all purchases
+
+  Returns JSON data for all purchases.
+
+### URL
+
+  /purchases
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `[{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }, { p_id: 2, a_id: 2, p_time: 1571965281495, r_id:1 }]`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Create new purchase
+
+  Creates a new purchase.
+
+### URL
+
+  /purchases
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ p_id: 0, a_id: [integer], p_time: [integer], r_id:[integer] }`
+   
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+
+## Get purchase by ID
+
+  Returns JSON data about a single purchase.
+
+### URL
+
+  /purchases/:id
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Purchase doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Update purchase by ID
+
+  Update a single purchase.
+
+### URL
+
+  /purchases/:id
+
+### Method:
+
+  `PUT`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  **Required:**
+ 
+   `{ p_id: [integer], a_id: [integer], p_time: [integer], r_id:[integer] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Purchase doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
