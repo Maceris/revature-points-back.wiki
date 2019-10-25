@@ -1,12 +1,11 @@
 # API Documentation
 
-[Example Documentation](Example)
-
 Table of contents:
 * [Get all associates](#get-all-associates)
 * [Create new associate](#create-new-associate)
 * [Login](#login)
 * [Get associate by ID](#get-associate-by-id)
+* [Update associate by ID](#update-associate-by-id)
 
 ## Get all associates
 
@@ -135,6 +134,51 @@ Table of contents:
     **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
  
 ### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "User doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+
+## Update associate by ID
+
+  Update a single associate.
+
+### URL
+
+  /associates/:id
+
+### Method:
+
+  `PUT`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  **Required:**
+ 
+   `{ a_id : [integer], f_name: [string],  l_name: [string], username: [string], password: [string], balance: [integer], t_id: [integer] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "User doesn't exist" }`
+
+  OR
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
