@@ -16,6 +16,11 @@ Table of contents:
 * [Create new purchase](#create-new-purchase)
 * [Get purchase by ID](#get-purchase-by-id)
 * [Update purchase by ID](#update-purchase-by-id)
+* [Get all rewards](#get-all-rewards)
+* [Create new reward](#create-new-reward)
+* [Get reward by ID](#get-reward-by-id)
+* [Update reward by ID](#update-reward-by-id)
+* [Delete reward by ID](#delete-reward-by-id)
 
 ## Get all associates
 
