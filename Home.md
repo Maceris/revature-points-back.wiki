@@ -6,6 +6,7 @@ Table of contents:
 * [Get all associates](#get-all-associates)
 * [Create new associate](#create-new-associate)
 * [Login](#login)
+* [Get associate by ID](#get-associate-by-id)
 
 ## Get all associates
 
@@ -37,11 +38,6 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
-### Sample Call:
-
-  ```javascript
-    // figure it out lol
-  ```
 
 
 ## Create new associate
@@ -77,11 +73,6 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
-### Sample Call:
-
-  ```javascript
-    // figure it out lol
-  ```
 
 ## Login
 
@@ -115,8 +106,35 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
-### Sample Call:
 
-  ```javascript
-    // figure it out lol
-  ```
+## Get associate by ID
+
+  Returns JSON data about a single associate.
+
+### URL
+
+  /associates/:id
+
+### Method:
+
+  `GET`
+  
+### URL Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
