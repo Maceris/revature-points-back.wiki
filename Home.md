@@ -496,6 +496,36 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
+## Get all purchases made by a specific associate
+
+  Returns JSON data for all purchases made by a specific associate
+
+### URL
+
+  /purchases?a_id=
+
+### Method:
+
+  `GET`
+  
+### Query Params
+
+   a_id
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `[{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }, { p_id: 2, a_id: 2, p_time: 1571965281495, r_id:1 }]`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
 
 
 ## Create new purchase
