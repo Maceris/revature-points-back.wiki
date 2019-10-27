@@ -27,12 +27,13 @@ Table of contents:
 
 | Route                      | Methods                |
 |----------------------------|------------------------|
-| `/login`                   | `POST`                 |
 | `/associates`              | `GET`, `POST`          |
+| `/associates/login`        | `POST`                 |
 | `/associates/:id`          | `GET`, `PUT`, `DELETE` |
 | `/trainers`                | `GET`, `POST`          |
+| `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
-| `/trainers/:id/associates` | `GET`                  |
+| `/trainers/:id/associates` | `GET`                  | is this possible?
 | `/purchases`               | `GET`, `POST`          |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
