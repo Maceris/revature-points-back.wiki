@@ -35,7 +35,7 @@ Table of contents:
 | `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
 | `/purchases`               | `GET`, `POST`          |
-| `/purchases?a_id`          | `GET`                  |
+| `/purchases?a_id=`          | `GET`                  |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
 | `/rewards/:id`             | `GET`, `PUT`, `DELETE` |
