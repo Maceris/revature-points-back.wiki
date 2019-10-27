@@ -33,7 +33,7 @@ Table of contents:
 | `/trainers`                | `GET`, `POST`          |
 | `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
-| `/trainers/:id/associates` | `GET`                  | is this possible?
+| `/trainers/:id/associates` | is this possible? `GET`| 
 | `/purchases`               | `GET`, `POST`          |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
