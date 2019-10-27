@@ -28,12 +28,12 @@ Table of contents:
 | Route                      | Methods                |
 |----------------------------|------------------------|
 | `/associates`              | `GET`, `POST`          |
+| `/associates?t_id=`        | `GET`                  |
 | `/associates/login`        | `POST`                 |
 | `/associates/:id`          | `GET`, `PUT`, `DELETE` |
 | `/trainers`                | `GET`, `POST`          |
 | `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
-| `/trainers/:id/associates` | is this possible? `GET`| 
 | `/purchases`               | `GET`, `POST`          |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
