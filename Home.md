@@ -39,40 +39,6 @@ Table of contents:
 | `/rewards`                 | `GET`, `POST`          |
 | `/rewards/:id`             | `GET`, `PUT`, `DELETE` |
 
-
-## Login
-
-  Attempt to log in with a username and password.
-
-### URL
-
-  /login
-
-### Method:
-
-  `POST`
-  
-### URL Params
-
-   None
-
-### Data Params
-
-  **Required:**
- 
-   `{ username: [string], password: [string] }`
-
-### Success Response:
-
-  * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
- 
-### Error Response:
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-
 ## Get all associates
 
   Returns JSON data for all associates.
@@ -138,6 +104,74 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
+## Get associates for trainer
+
+  Returns JSON data about all the associates in a trainers batch.
+
+### URL
+
+  /associates?t_id=
+
+### Method:
+
+  `GET`
+  
+### Query Params
+
+   **Required:**
+ 
+   `id=[integer]`
+
+### Data Params
+
+  None
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `[{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 7 }, { a_id : 13, f_name: "Steve",  l_name: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, t_id: 7 }]`
+ 
+### Error Response:
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Trainer doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+## Associate Login
+
+  Attempt to log in with a username and password.
+
+### URL
+
+  /associates/login
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ username: [string], password: [string] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
 
 ## Get associate by ID
 
@@ -287,6 +321,37 @@ Table of contents:
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
+## Trainer Login
+
+  Attempt to log in with a username and password.
+
+### URL
+
+  /trainers/login
+
+### Method:
+
+  `POST`
+  
+### URL Params
+
+   None
+
+### Data Params
+
+  **Required:**
+ 
+   `{ username: [string], password: [string] }`
+
+### Success Response:
+
+  * **Code:** 200 <br />
+    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+ 
+### Error Response:
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
 
 
 ## Create new trainer
@@ -400,46 +465,6 @@ Table of contents:
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
-
-
-## Get associates for trainer
-
-  Returns JSON data about all the associates in a trainers batch.
-
-### URL
-
-  /trainers/:id/associates
-
-### Method:
-
-  `GET`
-  
-### URL Params
-
-   **Required:**
- 
-   `id=[integer]`
-
-### Data Params
-
-  None
-
-### Success Response:
-
-  * **Code:** 200 <br />
-    **Content:** `[{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 7 }, { a_id : 13, f_name: "Steve",  l_name: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, t_id: 7 }]`
- 
-### Error Response:
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "Trainer doesn't exist" }`
-
-  OR
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-
 
 ## Get all purchases
 
