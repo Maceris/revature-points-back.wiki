@@ -2,18 +2,20 @@
 
 Table of contents:
 * [Route summary](#route-summary)
-* [Login](#login)
 * [Get all associates](#get-all-associates)
 * [Create new associate](#create-new-associate)
+* [Get associates for trainer](#get-associates-for-trainer)
+* [Associate Login](#associate-login)
 * [Get associate by ID](#get-associate-by-id)
 * [Update associate by ID](#update-associate-by-id)
 * [Delete associate by ID](#delete-associate-by-id)
 * [Get all trainers](#get-all-trainers)
+* [Trainer Login](#trainer-login)
 * [Create new trainer](#create-new-trainer)
 * [Get trainer by ID](#get-trainer-by-id)
 * [Update trainer by ID](#update-trainer-by-id)
-* [Get associates for trainer](#get-associates-for-trainer)
 * [Get all purchases](#get-all-purchases)
+* [Get all purchases made by a specific associate](#get-all-purchases-made-by-a-specific-associate)
 * [Create new purchase](#create-new-purchase)
 * [Get purchase by ID](#get-purchase-by-id)
 * [Update purchase by ID](#update-purchase-by-id)
@@ -35,7 +37,7 @@ Table of contents:
 | `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
 | `/purchases`               | `GET`, `POST`          |
-| `/purchases?a_id=`          | `GET`                  |
+| `/purchases?a_id=`         | `GET`                  |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
 | `/rewards/:id`             | `GET`, `PUT`, `DELETE` |
