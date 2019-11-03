@@ -30,14 +30,14 @@ Table of contents:
 | Route                      | Methods                |
 |----------------------------|------------------------|
 | `/associates`              | `GET`, `POST`          |
-| `/associates?trainerId=`        | `GET`                  |
+| `/associates?t_id=`        | `GET`                  |
 | `/associates/login`        | `POST`                 |
 | `/associates/:id`          | `GET`, `PUT`, `DELETE` |
 | `/trainers`                | `GET`, `POST`          |
 | `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
 | `/purchases`               | `GET`, `POST`          |
-| `/purchases?associateId=`         | `GET`                  |
+| `/purchases?a_id=`         | `GET`                  |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
 | `/rewards/:id`             | `GET`, `PUT`, `DELETE` |
@@ -113,7 +113,7 @@ Table of contents:
 
 ### URL
 
-  /associates?trainerId=
+  /associates?t_id=
 
 ### Method:
 
@@ -505,7 +505,7 @@ Table of contents:
 
 ### URL
 
-  /purchases?associateId=
+  /purchases?a_id=
 
 ### Method:
 
