@@ -30,14 +30,14 @@ Table of contents:
 | Route                      | Methods                |
 |----------------------------|------------------------|
 | `/associates`              | `GET`, `POST`          |
-| `/associates?t_id=`        | `GET`                  |
+| `/associates?trainerId=`        | `GET`                  |
 | `/associates/login`        | `POST`                 |
 | `/associates/:id`          | `GET`, `PUT`, `DELETE` |
 | `/trainers`                | `GET`, `POST`          |
 | `/trainers/login`          | `POST`                 |
 | `/trainers/:id`            | `GET`, `PUT`           |
 | `/purchases`               | `GET`, `POST`          |
-| `/purchases?a_id=`         | `GET`                  |
+| `/purchases?associateId=`         | `GET`                  |
 | `/purchases/:id`           | `GET`, `PUT`           |
 | `/rewards`                 | `GET`, `POST`          |
 | `/rewards/:id`             | `GET`, `PUT`, `DELETE` |
@@ -65,7 +65,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `[{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }, { a_id : 13, f_name: "Steve",  l_name: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, t_id: 1 }]`
+    **Content:** `[{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 1200, trainerId: 1 }, { associateId : 13, fname: "Steve",  lname: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, trainerId: 1 }]`
  
 ### Error Response:
 
@@ -94,13 +94,13 @@ Table of contents:
 
   **Required:**
  
-   `{ a_id : 0, f_name: [string],  l_name: [string], username: [string], password: [string], balance: [integer], t_id: 2 }`
+   `{ associateId : 0, fname: [string],  lname: [string], username: [string], password: [string], balance: [integer], trainerId: 2 }`
    
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 0, t_id: 0 }`
+    **Content:** `{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 0, trainerId: 0 }`
  
 ### Error Response:
 
@@ -113,7 +113,7 @@ Table of contents:
 
 ### URL
 
-  /associates?t_id=
+  /associates?trainerId=
 
 ### Method:
 
@@ -132,7 +132,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `[{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 7 }, { a_id : 13, f_name: "Steve",  l_name: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, t_id: 7 }]`
+    **Content:** `[{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 1200, trainerId: 7 }, { associateId : 13, fname: "Steve",  lname: "Harvey", username: "gameshowjoe", password: "Password1", balance: 73, trainerId: 7 }]`
  
 ### Error Response:
 
@@ -169,7 +169,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+    **Content:** `{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 1200, trainerId: 1 }`
  
 ### Error Response:
 
@@ -201,7 +201,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+    **Content:** `{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 1200, trainerId: 1 }`
  
 ### Error Response:
 
@@ -236,12 +236,12 @@ Table of contents:
 
   **Required:**
  
-   `{ a_id : [integer], f_name: [string],  l_name: [string], username: [string], password: [string], balance: [integer], t_id: [integer] }`
+   `{ associateId : [integer], fname: [string],  lname: [string], username: [string], password: [string], balance: [integer], trainerId: [integer] }`
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+    **Content:** `{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 1200, trainerId: 1 }`
  
 ### Error Response:
 
@@ -280,7 +280,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Sean",  l_name: "Pen", username: "freshlydeletedboy", password: "password123", balance: 1200, t_id: 1 }`
+    **Content:** `{ associateId : 12, fname: "Sean",  lname: "Pen", username: "freshlydeletedboy", password: "password123", balance: 1200, trainerId: 1 }`
  
 ### Error Response:
 
@@ -317,7 +317,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `[{ t_id : 1, f_name: "Adam",  l_name: "AlsoAdam", username: "adam", password: "password2" }, { t_id : 2, f_name: "Bruce",  l_name: "Lee", username: "steve33", password: "D6?erR@f^N$ReaYS" }]`
+    **Content:** `[{ trainerId : 1, fname: "Adam",  lname: "AlsoAdam", username: "adam", password: "password2" }, { trainerId : 2, fname: "Bruce",  lname: "Lee", username: "steve33", password: "D6?erR@f^N$ReaYS" }]`
  
 ### Error Response:
 
@@ -349,7 +349,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ a_id : 12, f_name: "Michael",  l_name: "Bay", username: "explosionboy", password: "password123", balance: 1200, t_id: 1 }`
+    **Content:** `{ associateId : 12, fname: "Michael",  lname: "Bay", username: "explosionboy", password: "password123", balance: 1200, trainerId: 1 }`
  
 ### Error Response:
 
@@ -377,13 +377,13 @@ Table of contents:
 
   **Required:**
  
-   `{ t_id : 0, f_name: [string],  l_name: [string], username: [string], password: [string] }`
+   `{ trainerId : 0, fname: [string],  lname: [string], username: [string], password: [string] }`
    
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
+    **Content:** `{ trainerId : 3, fname: "Mike",  lname: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
  
 ### Error Response:
 
@@ -417,7 +417,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
+    **Content:** `{ trainerId : 3, fname: "Mike",  lname: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
  
 ### Error Response:
 
@@ -452,12 +452,12 @@ Table of contents:
 
   **Required:**
  
-   `{ t_id : [integer], f_name: [string],  l_name: [string], username: [string], password: [string] }`
+   `{ trainerId : [integer], fname: [string],  lname: [string], username: [string], password: [string] }`
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ t_id : 3, f_name: "Mike",  l_name: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
+    **Content:** `{ trainerId : 3, fname: "Mike",  lname: "Smith", username: "msmith", password: "ZPUc+r-7P!Cn5A92" }`
  
 ### Error Response:
 
@@ -492,7 +492,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `[{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }, { p_id: 2, a_id: 2, p_time: 1571965281495, r_id:1 }]`
+    **Content:** `[{ p_id: 1, associateId: 2, p_time: 1571965281485, r_id:1 }, { p_id: 2, associateId: 2, p_time: 1571965281495, r_id:1 }]`
  
 ### Error Response:
 
@@ -505,7 +505,7 @@ Table of contents:
 
 ### URL
 
-  /purchases?a_id=
+  /purchases?associateId=
 
 ### Method:
 
@@ -513,7 +513,7 @@ Table of contents:
   
 ### Query Params
 
-   a_id
+   associateId
 
 ### Data Params
 
@@ -522,7 +522,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `[{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }, { p_id: 2, a_id: 2, p_time: 1571965281495, r_id:1 }]`
+    **Content:** `[{ p_id: 1, associateId: 2, p_time: 1571965281485, r_id:1 }, { p_id: 2, associateId: 2, p_time: 1571965281495, r_id:1 }]`
  
 ### Error Response:
 
@@ -551,13 +551,13 @@ Table of contents:
 
   **Required:**
  
-   `{ p_id: 0, a_id: [integer], p_time: [integer], r_id:[integer] }`
+   `{ p_id: 0, associateId: [integer], p_time: [integer], r_id:[integer] }`
    
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }`
+    **Content:** `{ p_id: 1, associateId: 2, p_time: 1571965281485, r_id:1 }`
  
 ### Error Response:
 
@@ -591,7 +591,7 @@ Table of contents:
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }`
+    **Content:** `{ p_id: 1, associateId: 2, p_time: 1571965281485, r_id:1 }`
  
 ### Error Response:
 
@@ -626,12 +626,12 @@ Table of contents:
 
   **Required:**
  
-   `{ p_id: [integer], a_id: [integer], p_time: [integer], r_id:[integer] }`
+   `{ p_id: [integer], associateId: [integer], p_time: [integer], r_id:[integer] }`
 
 ### Success Response:
 
   * **Code:** 200 <br />
-    **Content:** `{ p_id: 1, a_id: 2, p_time: 1571965281485, r_id:1 }`
+    **Content:** `{ p_id: 1, associateId: 2, p_time: 1571965281485, r_id:1 }`
  
 ### Error Response:
 
